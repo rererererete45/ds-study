@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 1 / 11 |
 | 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
-| 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 0 / 8 |
+| 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 1 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
 | 5 | [머신러닝·딥러닝 문제해결 전략](#5-문제해결-전략) | 6~9장 중 대회 하나 | ⬜ |
 
@@ -39,7 +39,7 @@
 | 장 | 주제 | 노트 | 실습 | 이어지는 핸즈온 | 상태 |
 |---|---|---|---|---|---|
 | 1 | 딥러닝 한눈에 살펴보기 | | | | ⬜ |
-| 2 | 인공 신경망 ANN 이해하기 | | | [9장](../study/09_artificial_neural_networks.md) | ⬜ |
+| 2 | 인공 신경망 ANN 이해하기 | [노트](02_tencho/02_artificial_neural_network.md) | [노트북](02_tencho/02_artificial_neural_network.ipynb) | [9장](../study/09_artificial_neural_networks.md) | ✅ |
 | 3 | 간단한 신경망 만들기 | | | [10장](../study/10_neural_nets_with_pytorch.md) | ⬜ |
 | 4 | 사진 분류하기: CNN과 VGG | | | [12장](../study/12_deep_computer_vision_with_cnns.md) | ⬜ |
 | 5 | ResNet 만들기 | | | [11장](../study/11_training_deep_neural_networks.md) · [12장](../study/12_deep_computer_vision_with_cnns.md) | ⬜ |
