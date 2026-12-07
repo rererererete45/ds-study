@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/02_tencho/03_simple_neural_network.ipynb)
 
-← [2장. 인공 신경망 ANN 이해하기](02_artificial_neural_network.md) · [📚 전체 목차](../README.md) · 4장. 사진 분류하기: CNN과 VGG (예정) →
+← [2장. 인공 신경망 ANN 이해하기](02_artificial_neural_network.md) · [📚 전체 목차](../README.md) · [4장. 사진 분류하기: CNN과 VGG](04_cnn_vgg.md) →
 
 > 📘 **교재** 『텐초의 파이토치 딥러닝 특강』 3장
 >
@@ -365,4 +365,4 @@ SGD는 0.01 × 50 = 0.5와 0.01 × 0.5 = 0.005다. Adam의 첫걸음은 거의 �
 
 ---
 
-← [2장. 인공 신경망 ANN 이해하기](02_artificial_neural_network.md) · [📚 전체 목차](../README.md) · 4장. 사진 분류하기: CNN과 VGG (예정) →
+← [2장. 인공 신경망 ANN 이해하기](02_artificial_neural_network.md) · [📚 전체 목차](../README.md) · [4장. 사진 분류하기: CNN과 VGG](04_cnn_vgg.md) →
