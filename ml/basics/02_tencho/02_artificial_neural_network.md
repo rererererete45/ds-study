@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/02_tencho/02_artificial_neural_network.ipynb)
 
-← 1장. 딥러닝 한눈에 살펴보기 (예정) · [📚 전체 목차](../README.md) · [3장. 간단한 신경망 만들기](03_simple_neural_network.md) →
+← [1장. 딥러닝 한눈에 살펴보기](01_deep_learning_overview.md) · [📚 전체 목차](../README.md) · [3장. 간단한 신경망 만들기](03_simple_neural_network.md) →
 
 > 📘 **교재** 『텐초의 파이토치 딥러닝 특강』 2장, 부록 B
 >
@@ -349,4 +349,4 @@ b3  -0.11794139  -0.11794139
 
 ---
 
-← 1장. 딥러닝 한눈에 살펴보기 (예정) · [📚 전체 목차](../README.md) · [3장. 간단한 신경망 만들기](03_simple_neural_network.md) →
+← [1장. 딥러닝 한눈에 살펴보기](01_deep_learning_overview.md) · [📚 전체 목차](../README.md) · [3장. 간단한 신경망 만들기](03_simple_neural_network.md) →
