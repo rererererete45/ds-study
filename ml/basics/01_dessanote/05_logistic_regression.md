@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/05_logistic_regression.ipynb)
 
-[← 4장. 선형 회귀](04_linear_regression.md) · [📚 전체 목차](../README.md) · 6장. K-최근접 이웃 (예정) →
+[← 4장. 선형 회귀](04_linear_regression.md) · [📚 전체 목차](../README.md) · [6장. K-최근접 이웃 →](06_knn.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 5장
 >
@@ -458,4 +458,4 @@ p = 1 ÷ (1 + e⁰) = 1 ÷ 2 = 0.5다. 0.5 이상이면 1이므로 예측값은 
 
 ---
 
-[← 4장. 선형 회귀](04_linear_regression.md) · [📚 전체 목차](../README.md) · 6장. K-최근접 이웃 (예정) →
+[← 4장. 선형 회귀](04_linear_regression.md) · [📚 전체 목차](../README.md) · [6장. K-최근접 이웃 →](06_knn.md)
