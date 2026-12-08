@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/02_tencho/10_lstm.ipynb)
 
-← [6장. 넷플릭스 주가 예측하기: RNN](06_rnn.md) · [📚 전체 목차](../README.md) · 11장. 직접 만드는 번역기: 어텐션 기계 번역 (예정) →
+← [6장. 넷플릭스 주가 예측하기: RNN](06_rnn.md) · [📚 전체 목차](../README.md) · [11장. 직접 만드는 번역기: 어텐션 기계 번역](11_attention.md) →
 
 > 📘 **교재** 『텐초의 파이토치 딥러닝 특강』 10장
 >
@@ -304,4 +304,4 @@ LSTM은 글이 길고 데이터가 많을 때 값을 한다. 모델 이름보다
 
 ---
 
-← [6장. 넷플릭스 주가 예측하기: RNN](06_rnn.md) · [📚 전체 목차](../README.md) · 11장. 직접 만드는 번역기: 어텐션 기계 번역 (예정) →
+← [6장. 넷플릭스 주가 예측하기: RNN](06_rnn.md) · [📚 전체 목차](../README.md) · [11장. 직접 만드는 번역기: 어텐션 기계 번역](11_attention.md) →
