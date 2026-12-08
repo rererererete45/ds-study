@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 1 / 11 |
 | 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
-| 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 4 / 8 |
+| 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 5 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
 | 5 | [머신러닝·딥러닝 문제해결 전략](#5-문제해결-전략) | 6~9장 중 대회 하나 | ⬜ |
 
@@ -43,7 +43,7 @@
 | 3 | 간단한 신경망 만들기 | [노트](02_tencho/03_simple_neural_network.md) | [노트북](02_tencho/03_simple_neural_network.ipynb) | [10장](../study/10_neural_nets_with_pytorch.md) | ✅ |
 | 4 | 사진 분류하기: CNN과 VGG | [노트](02_tencho/04_cnn_vgg.md) | [노트북](02_tencho/04_cnn_vgg.ipynb) | [12장](../study/12_deep_computer_vision_with_cnns.md) | ✅ |
 | 5 | ResNet 만들기 | [노트](02_tencho/05_resnet.md) | [노트북](02_tencho/05_resnet.ipynb) | [11장](../study/11_training_deep_neural_networks.md) · [12장](../study/12_deep_computer_vision_with_cnns.md) | ✅ |
-| 6 | 넷플릭스 주가 예측하기: RNN | | | [13장](../study/13_processing_sequences_using_rnns_and_cnns.md) | ⬜ |
+| 6 | 넷플릭스 주가 예측하기: RNN | [노트](02_tencho/06_rnn.md) | [노트북](02_tencho/06_rnn.ipynb) | [13장](../study/13_processing_sequences_using_rnns_and_cnns.md) | ✅ |
 | 10 | 글쓰는 인공지능: LSTM 텍스트 생성 | | | [13장](../study/13_processing_sequences_using_rnns_and_cnns.md) · [14장](../study/14_nlp_with_rnns_and_attention.md) | ⬜ |
 | 11 | 직접 만드는 번역기: 어텐션 기계 번역 | | | [14장](../study/14_nlp_with_rnns_and_attention.md) · [15장](../study/15_transformers_for_nlp_and_chatbots.md) | ⬜ |
 

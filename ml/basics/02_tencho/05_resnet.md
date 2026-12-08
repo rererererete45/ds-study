@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/02_tencho/05_resnet.ipynb)
 
-← [4장. 사진 분류하기: CNN과 VGG](04_cnn_vgg.md) · [📚 전체 목차](../README.md) · 6장. 넷플릭스 주가 예측하기: RNN (예정) →
+← [4장. 사진 분류하기: CNN과 VGG](04_cnn_vgg.md) · [📚 전체 목차](../README.md) · [6장. 넷플릭스 주가 예측하기: RNN](06_rnn.md) →
 
 > 📘 **교재** 『텐초의 파이토치 딥러닝 특강』 5장
 >
@@ -308,4 +308,4 @@ head = nn.Linear(512, 10)        # 이 층만 학습한다
 
 ---
 
-← [4장. 사진 분류하기: CNN과 VGG](04_cnn_vgg.md) · [📚 전체 목차](../README.md) · 6장. 넷플릭스 주가 예측하기: RNN (예정) →
+← [4장. 사진 분류하기: CNN과 VGG](04_cnn_vgg.md) · [📚 전체 목차](../README.md) · [6장. 넷플릭스 주가 예측하기: RNN](06_rnn.md) →
