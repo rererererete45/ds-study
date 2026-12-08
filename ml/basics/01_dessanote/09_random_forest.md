@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/09_random_forest.ipynb)
 
-[← 8장. 결정 트리](08_decision_tree.md) · [📚 전체 목차](../README.md) · 10장. XGBoost (예정) →
+[← 8장. 결정 트리](08_decision_tree.md) · [📚 전체 목차](../README.md) · [10장. XGBoost →](10_xgboost.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 9장
 >
@@ -426,4 +426,4 @@ f_t는 t번째 트리의 예측, f̄는 그 평균(숲의 예측), T는 트리 �
 
 ---
 
-[← 8장. 결정 트리](08_decision_tree.md) · [📚 전체 목차](../README.md) · 10장. XGBoost (예정) →
+[← 8장. 결정 트리](08_decision_tree.md) · [📚 전체 목차](../README.md) · [10장. XGBoost →](10_xgboost.md)
