@@ -6,7 +6,7 @@
 
 | 단계 | 할 일 | 범위 | 진도 |
 |---|---|---|---|
-| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 5 / 11 |
+| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 6 / 11 |
 | 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
 | 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 8 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
@@ -26,7 +26,7 @@
 | 6 | K-최근접 이웃(KNN): 와인 등급 예측 | [노트](01_dessanote/06_knn.md) | [노트북](01_dessanote/06_knn.ipynb) | [1장](../study/01_the_machine_learning_landscape.md) | ✅ |
 | 7 | 나이브 베이즈: 스팸 여부 판단 | [노트](01_dessanote/07_naive_bayes.md) | [노트북](01_dessanote/07_naive_bayes.ipynb) | [3장 스팸 분류기](../study/03_classification.md#8-4-스팸-분류기) | ✅ |
 | 8 | 결정 트리: 연봉 예측 | [노트](01_dessanote/08_decision_tree.md) | [노트북](01_dessanote/08_decision_tree.ipynb) | [5장](../study/05_decision_trees.md) | ✅ |
-| 9 | 랜덤 포레스트: 중고차 가격 예측 | | | [6장](../study/06_ensemble_learning_and_random_forests.md) | ⬜ |
+| 9 | 랜덤 포레스트: 중고차 가격 예측 | [노트](01_dessanote/09_random_forest.md) | [노트북](01_dessanote/09_random_forest.ipynb) | [6장](../study/06_ensemble_learning_and_random_forests.md) | ✅ |
 | 10 | XGBoost: 커플 성사 여부 예측 | | | [6장](../study/06_ensemble_learning_and_random_forests.md) | ⬜ |
 | 11 | LightGBM: 이상거래 예측 | | | [6장](../study/06_ensemble_learning_and_random_forests.md) | ⬜ |
 | 12 | K-평균 군집화: 비슷한 속성끼리 분류 | | | [8장](../study/08_unsupervised_learning.md) | ⬜ |

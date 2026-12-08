@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/08_decision_tree.ipynb)
 
-[← 7장. 나이브 베이즈](07_naive_bayes.md) · [📚 전체 목차](../README.md) · 9장. 랜덤 포레스트 (예정) →
+[← 7장. 나이브 베이즈](07_naive_bayes.md) · [📚 전체 목차](../README.md) · [9장. 랜덤 포레스트 →](09_random_forest.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 8장
 >
@@ -402,4 +402,4 @@ $$\text{Gini} = 1 - \sum_{i=1}^{k} p_i^2 \qquad \text{질문의 점수} = \frac{
 
 ---
 
-[← 7장. 나이브 베이즈](07_naive_bayes.md) · [📚 전체 목차](../README.md) · 9장. 랜덤 포레스트 (예정) →
+[← 7장. 나이브 베이즈](07_naive_bayes.md) · [📚 전체 목차](../README.md) · [9장. 랜덤 포레스트 →](09_random_forest.md)
