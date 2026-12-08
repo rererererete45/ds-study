@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/07_naive_bayes.ipynb)
 
-[← 6장. K-최근접 이웃](06_knn.md) · [📚 전체 목차](../README.md) · 8장. 결정 트리 (예정) →
+[← 6장. K-최근접 이웃](06_knn.md) · [📚 전체 목차](../README.md) · [8장. 결정 트리 →](08_decision_tree.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 7장
 >
@@ -436,4 +436,4 @@ P(lunch | 스팸) = 0이라 곱 전체가 0이 되고, free·prize·claim이 아
 
 ---
 
-[← 6장. K-최근접 이웃](06_knn.md) · [📚 전체 목차](../README.md) · 8장. 결정 트리 (예정) →
+[← 6장. K-최근접 이웃](06_knn.md) · [📚 전체 목차](../README.md) · [8장. 결정 트리 →](08_decision_tree.md)
