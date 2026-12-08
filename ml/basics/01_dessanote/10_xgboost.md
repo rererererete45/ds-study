@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/10_xgboost.ipynb)
 
-[← 9장. 랜덤 포레스트](09_random_forest.md) · [📚 전체 목차](../README.md) · 11장. LightGBM (예정) →
+[← 9장. 랜덤 포레스트](09_random_forest.md) · [📚 전체 목차](../README.md) · [11장. LightGBM →](11_lightgbm.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 10장
 >
@@ -393,4 +393,4 @@ G = 100 × 0.2 − 30 = −10, H = 100 × 0.2 × 0.8 = 16. 잎 값 = −0.3 × (
 
 ---
 
-[← 9장. 랜덤 포레스트](09_random_forest.md) · [📚 전체 목차](../README.md) · 11장. LightGBM (예정) →
+[← 9장. 랜덤 포레스트](09_random_forest.md) · [📚 전체 목차](../README.md) · [11장. LightGBM →](11_lightgbm.md)

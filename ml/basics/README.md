@@ -6,7 +6,7 @@
 
 | 단계 | 할 일 | 범위 | 진도 |
 |---|---|---|---|
-| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 7 / 11 |
+| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 8 / 11 |
 | 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
 | 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 8 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
@@ -28,7 +28,7 @@
 | 8 | 결정 트리: 연봉 예측 | [노트](01_dessanote/08_decision_tree.md) | [노트북](01_dessanote/08_decision_tree.ipynb) | [5장](../study/05_decision_trees.md) | ✅ |
 | 9 | 랜덤 포레스트: 중고차 가격 예측 | [노트](01_dessanote/09_random_forest.md) | [노트북](01_dessanote/09_random_forest.ipynb) | [6장](../study/06_ensemble_learning_and_random_forests.md) | ✅ |
 | 10 | XGBoost: 커플 성사 여부 예측 | [노트](01_dessanote/10_xgboost.md) | [노트북](01_dessanote/10_xgboost.ipynb) | [6장](../study/06_ensemble_learning_and_random_forests.md) | ✅ |
-| 11 | LightGBM: 이상거래 예측 | | | [6장](../study/06_ensemble_learning_and_random_forests.md) | ⬜ |
+| 11 | LightGBM: 이상거래 예측 | [노트](01_dessanote/11_lightgbm.md) | [노트북](01_dessanote/11_lightgbm.ipynb) | [6장](../study/06_ensemble_learning_and_random_forests.md) | ✅ |
 | 12 | K-평균 군집화: 비슷한 속성끼리 분류 | | | [8장](../study/08_unsupervised_learning.md) | ⬜ |
 | 13 | 주성분 분석(PCA): 차원 축소 | | | [7장](../study/07_dimensionality_reduction.md) | ⬜ |
 
