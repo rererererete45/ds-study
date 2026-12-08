@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/02_tencho/04_cnn_vgg.ipynb)
 
-← [3장. 간단한 신경망 만들기](03_simple_neural_network.md) · [📚 전체 목차](../README.md) · 5장. ResNet 만들기 (예정) →
+← [3장. 간단한 신경망 만들기](03_simple_neural_network.md) · [📚 전체 목차](../README.md) · [5장. ResNet 만들기](05_resnet.md) →
 
 > 📘 **교재** 『텐초의 파이토치 딥러닝 특강』 4장
 >
@@ -304,4 +304,4 @@ vgg.classifier[6] = nn.Linear(4096, 10)           # 새 층은 자동으로 학�
 
 ---
 
-← [3장. 간단한 신경망 만들기](03_simple_neural_network.md) · [📚 전체 목차](../README.md) · 5장. ResNet 만들기 (예정) →
+← [3장. 간단한 신경망 만들기](03_simple_neural_network.md) · [📚 전체 목차](../README.md) · [5장. ResNet 만들기](05_resnet.md) →
