@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/02_tencho/06_rnn.ipynb)
 
-← [5장. ResNet 만들기](05_resnet.md) · [📚 전체 목차](../README.md) · 10장. 글쓰는 인공지능: LSTM 텍스트 생성 (예정) →
+← [5장. ResNet 만들기](05_resnet.md) · [📚 전체 목차](../README.md) · [10장. 글쓰는 인공지능: LSTM 텍스트 생성](10_lstm.md) →
 
 > 📘 **교재** 『텐초의 파이토치 딥러닝 특강』 6장
 >
@@ -319,4 +319,4 @@ def forward(self, x):
 
 ---
 
-← [5장. ResNet 만들기](05_resnet.md) · [📚 전체 목차](../README.md) · 10장. 글쓰는 인공지능: LSTM 텍스트 생성 (예정) →
+← [5장. ResNet 만들기](05_resnet.md) · [📚 전체 목차](../README.md) · [10장. 글쓰는 인공지능: LSTM 텍스트 생성](10_lstm.md) →
