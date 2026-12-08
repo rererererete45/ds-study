@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/06_knn.ipynb)
 
-[← 5장. 로지스틱 회귀](05_logistic_regression.md) · [📚 전체 목차](../README.md) · 7장. 나이브 베이즈 (예정) →
+[← 5장. 로지스틱 회귀](05_logistic_regression.md) · [📚 전체 목차](../README.md) · [7장. 나이브 베이즈 →](07_naive_bayes.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 6장
 >
@@ -434,4 +434,4 @@ KNN은 `predict()`가 느려진다. `fit()`은 저장만 하지만, `predict()`�
 
 ---
 
-[← 5장. 로지스틱 회귀](05_logistic_regression.md) · [📚 전체 목차](../README.md) · 7장. 나이브 베이즈 (예정) →
+[← 5장. 로지스틱 회귀](05_logistic_regression.md) · [📚 전체 목차](../README.md) · [7장. 나이브 베이즈 →](07_naive_bayes.md)

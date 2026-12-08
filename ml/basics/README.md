@@ -6,7 +6,7 @@
 
 | 단계 | 할 일 | 범위 | 진도 |
 |---|---|---|---|
-| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 3 / 11 |
+| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 4 / 11 |
 | 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
 | 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 8 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
@@ -24,7 +24,7 @@
 | 4 | 선형 회귀: 보험료 예측 | [노트](01_dessanote/04_linear_regression.md) | [노트북](01_dessanote/04_linear_regression.ipynb) | [2장](../study/02_end_to_end_machine_learning_project.md) · [4장](../study/04_training_linear_models.md) | ✅ |
 | 5 | 로지스틱 회귀: 타이타닉 생존자 예측 | [노트](01_dessanote/05_logistic_regression.md) | [노트북](01_dessanote/05_logistic_regression.ipynb) | [3장](../study/03_classification.md) · [4장](../study/04_training_linear_models.md) | ✅ |
 | 6 | K-최근접 이웃(KNN): 와인 등급 예측 | [노트](01_dessanote/06_knn.md) | [노트북](01_dessanote/06_knn.ipynb) | [1장](../study/01_the_machine_learning_landscape.md) | ✅ |
-| 7 | 나이브 베이즈: 스팸 여부 판단 | | | [3장 스팸 분류기](../study/03_classification.md) | ⬜ |
+| 7 | 나이브 베이즈: 스팸 여부 판단 | [노트](01_dessanote/07_naive_bayes.md) | [노트북](01_dessanote/07_naive_bayes.ipynb) | [3장 스팸 분류기](../study/03_classification.md#8-4-스팸-분류기) | ✅ |
 | 8 | 결정 트리: 연봉 예측 | | | [5장](../study/05_decision_trees.md) | ⬜ |
 | 9 | 랜덤 포레스트: 중고차 가격 예측 | | | [6장](../study/06_ensemble_learning_and_random_forests.md) | ⬜ |
 | 10 | XGBoost: 커플 성사 여부 예측 | | | [6장](../study/06_ensemble_learning_and_random_forests.md) | ⬜ |
