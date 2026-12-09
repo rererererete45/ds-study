@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/11_lightgbm.ipynb)
 
-[← 10장. XGBoost](10_xgboost.md) · [📚 전체 목차](../README.md) · 12장. K-평균 군집화 (예정) →
+[← 10장. XGBoost](10_xgboost.md) · [📚 전체 목차](../README.md) · [12장. K-평균 군집화 →](12_kmeans.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 11장
 >
@@ -404,4 +404,4 @@ G = 50 × 0.0001 − 2 = −1.995, H = 50 × 0.0001 × 0.9999 ≈ 0.005.
 
 ---
 
-[← 10장. XGBoost](10_xgboost.md) · [📚 전체 목차](../README.md) · 12장. K-평균 군집화 (예정) →
+[← 10장. XGBoost](10_xgboost.md) · [📚 전체 목차](../README.md) · [12장. K-평균 군집화 →](12_kmeans.md)
