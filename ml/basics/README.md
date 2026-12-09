@@ -7,7 +7,7 @@
 | 단계 | 할 일 | 범위 | 진도 |
 |---|---|---|---|
 | 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 11 / 11 |
-| 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
+| 2 | [핸즈온 1부 복습](#2-핸즈온-1부-복습) | 1~8장 | 1 / 8 |
 | 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 8 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
 | 5 | [머신러닝·딥러닝 문제해결 전략](#5-문제해결-전략) | 6~9장 중 대회 하나 | ⬜ |
@@ -31,6 +31,21 @@
 | 11 | LightGBM: 이상거래 예측 | [노트](01_dessanote/11_lightgbm.md) | [노트북](01_dessanote/11_lightgbm.ipynb) | [6장](../study/06_ensemble_learning_and_random_forests.md) | ✅ |
 | 12 | K-평균 군집화: 비슷한 속성끼리 분류 | [노트](01_dessanote/12_kmeans.md) | [노트북](01_dessanote/12_kmeans.ipynb) | [8장](../study/08_unsupervised_learning.md) | ✅ |
 | 13 | 주성분 분석(PCA): 차원 축소 | [노트](01_dessanote/13_pca.md) | [노트북](01_dessanote/13_pca.ipynb) | [7장](../study/07_dimensionality_reduction.md) | ✅ |
+
+## 2. 핸즈온 1부 복습
+
+기초 노트와 같은 형식(실습 → 원리 → 셀프 테스트)으로 다듬고, 코랩 노트북을 붙인다.
+
+| 장 | 주제 | 노트 | 실습 | 이어지는 기초 노트 | 상태 |
+|---|---|---|---|---|---|
+| 1 | 한눈에 보는 머신러닝 | [노트](../study/01_the_machine_learning_landscape.md) | [노트북](../study/01_the_machine_learning_landscape.ipynb) | [데싸 1장](01_dessanote/01_ml_overview.md) · [4장](01_dessanote/04_linear_regression.md) · [6장](01_dessanote/06_knn.md) | ✅ |
+| 2 | 머신러닝 프로젝트 처음부터 끝까지 | [노트](../study/02_end_to_end_machine_learning_project.md) | — | [데싸 4장](01_dessanote/04_linear_regression.md) | ⬜ |
+| 3 | 분류 | [노트](../study/03_classification.md) | — | [데싸 5장](01_dessanote/05_logistic_regression.md) · [7장](01_dessanote/07_naive_bayes.md) | ⬜ |
+| 4 | 모델 훈련 | [노트](../study/04_training_linear_models.md) | — | [데싸 4장](01_dessanote/04_linear_regression.md) · [5장](01_dessanote/05_logistic_regression.md) | ⬜ |
+| 5 | 결정 트리 | [노트](../study/05_decision_trees.md) | — | [데싸 8장](01_dessanote/08_decision_tree.md) | ⬜ |
+| 6 | 앙상블 학습과 랜덤 포레스트 | [노트](../study/06_ensemble_learning_and_random_forests.md) | — | [데싸 9장](01_dessanote/09_random_forest.md) · [10장](01_dessanote/10_xgboost.md) · [11장](01_dessanote/11_lightgbm.md) | ⬜ |
+| 7 | 차원 축소 | [노트](../study/07_dimensionality_reduction.md) | — | [데싸 13장](01_dessanote/13_pca.md) | ⬜ |
+| 8 | 비지도 학습 | [노트](../study/08_unsupervised_learning.md) | — | [데싸 12장](01_dessanote/12_kmeans.md) | ⬜ |
 
 ## 3. 텐초 파이토치
 
