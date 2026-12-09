@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/12_kmeans.ipynb)
 
-[← 11장. LightGBM](11_lightgbm.md) · [📚 전체 목차](../README.md) · 13장. 주성분 분석(PCA) (예정) →
+[← 11장. LightGBM](11_lightgbm.md) · [📚 전체 목차](../README.md) · [13장. 주성분 분석(PCA) →](13_pca.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 12장
 >
@@ -336,4 +336,4 @@ s = (4.667 − 1) ÷ 4.667 = **0.786**. `silhouette_samples`의 넷째 값과 �
 
 ---
 
-[← 11장. LightGBM](11_lightgbm.md) · [📚 전체 목차](../README.md) · 13장. 주성분 분석(PCA) (예정) →
+[← 11장. LightGBM](11_lightgbm.md) · [📚 전체 목차](../README.md) · [13장. 주성분 분석(PCA) →](13_pca.md)
