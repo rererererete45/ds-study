@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rererererete45/ds-study/blob/main/ml/basics/01_dessanote/04_linear_regression.ipynb)
 
-← 1장. 한눈에 살펴보는 머신러닝 (예정) · [📚 전체 목차](../README.md) · [5장. 로지스틱 회귀 →](05_logistic_regression.md)
+[← 1장. 한눈에 살펴보는 머신러닝](01_ml_overview.md) · [📚 전체 목차](../README.md) · [5장. 로지스틱 회귀 →](05_logistic_regression.md)
 
 > 📘 **교재** 『Must Have 데싸노트의 실전에서 통하는 머신러닝』 4장
 >
@@ -440,4 +440,4 @@ BMI의 효과가 흡연 여부에 따라 다른데(상호작용), 선형 회귀�
 
 ---
 
-← 1장. 한눈에 살펴보는 머신러닝 (예정) · [📚 전체 목차](../README.md) · [5장. 로지스틱 회귀 →](05_logistic_regression.md)
+[← 1장. 한눈에 살펴보는 머신러닝](01_ml_overview.md) · [📚 전체 목차](../README.md) · [5장. 로지스틱 회귀 →](05_logistic_regression.md)

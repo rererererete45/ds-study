@@ -6,7 +6,7 @@
 
 | 단계 | 할 일 | 범위 | 진도 |
 |---|---|---|---|
-| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 9 / 11 |
+| 1 | [데싸노트의 실전에서 통하는 머신러닝](#1-데싸노트) | 1장, 4~13장 | 10 / 11 |
 | 2 | [핸즈온](../study/README.md) 1부 복습 | 1~8장 | ⬜ |
 | 3 | [텐초의 파이토치 딥러닝 특강](#3-텐초-파이토치) | 1~6장 → 10장 → 11장 | 8 / 8 |
 | 4 | [핸즈온](../study/README.md) 2부 복습 | 9장부터 | ⬜ |
@@ -20,7 +20,7 @@
 
 | 장 | 주제 | 노트 | 실습 | 이어지는 핸즈온 | 상태 |
 |---|---|---|---|---|---|
-| 1 | 한눈에 살펴보는 머신러닝 | | | | ⬜ |
+| 1 | 한눈에 살펴보는 머신러닝: 큰 그림 잡기 | [노트](01_dessanote/01_ml_overview.md) | [노트북](01_dessanote/01_ml_overview.ipynb) | [1장](../study/01_the_machine_learning_landscape.md) | ✅ |
 | 4 | 선형 회귀: 보험료 예측 | [노트](01_dessanote/04_linear_regression.md) | [노트북](01_dessanote/04_linear_regression.ipynb) | [2장](../study/02_end_to_end_machine_learning_project.md) · [4장](../study/04_training_linear_models.md) | ✅ |
 | 5 | 로지스틱 회귀: 타이타닉 생존자 예측 | [노트](01_dessanote/05_logistic_regression.md) | [노트북](01_dessanote/05_logistic_regression.ipynb) | [3장](../study/03_classification.md) · [4장](../study/04_training_linear_models.md) | ✅ |
 | 6 | K-최근접 이웃(KNN): 와인 등급 예측 | [노트](01_dessanote/06_knn.md) | [노트북](01_dessanote/06_knn.ipynb) | [1장](../study/01_the_machine_learning_landscape.md) | ✅ |
